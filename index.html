@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Portfolio d’un étudiant en BTS Services Informatiques aux Organisations : projets, stages, veille technologique et tableau de synthèse.">
+  <title>Portfolio BTS SIO</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23776274'/%3E%3Ctext x='32' y='47' font-size='44' text-anchor='middle' font-family='Georgia,serif' font-weight='900' fill='%23E6CCBE'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Chaque <section class="band"> est un module indépendant : supprimez-le, dupliquez-le ou changez-le de place. -->
+
+  <!-- BARRE DE NAVIGATION : fixe en haut de page, menu burger sur mobile -->
+  <div class="topbar" id="topbar">
+    <div class="in top">
+      <a class="logo" href="#accueil">L. Devine</a>
+      <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span class="burger-box" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav class="nav" id="menu" aria-label="Navigation principale">
+        <a href="#apropos">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#veille">Veille</a>
+        <a href="#synthese">Synthèse</a>
+        <a href="#contact">Contact</a>
+        <button class="btn" id="theme" type="button" aria-label="Changer de thème clair ou sombre">Thème</button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- MODULE : accueil -->
+  <header class="hero" id="accueil">
+    <div class="in">
+
+      <h1>Lorys Devine</h1>
+
+      <div class="hero-foot">
+        <p class="lead">Alternant en 1ère année de BTS Services Informatique aux Organisations à l'IRIS.</p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Actuellement en<sup></sup> alternance<br>chez Pluxee France : 2026 – 2028</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- MODULE : à propos -->
+    <section class="band b-rose" id="apropos">
+      <div class="in split">
+        <h2>À propos</h2>
+        <div class="stack">
+          <p class="big">Depuis toujours, j'ai éprouvé de la curiosité dans le monde qui m'entoure, cela m'a mené à l'informatique.</p>
+          <p>Le BTS SIO permet de renforcer mes connaissances techniques en affirmant mes bases tout en progressant dans un domaine qui me passionne.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE : compétences -->
+    <section class="band b-paper" id="competences">
+      <div class="in split">
+        <h2>Compé&shy;tences</h2>
+        <div class="skill-rows">
+          <div class="skill-row">
+            <h3>Systèmes et réseaux</h3>
+            <ul class="inline"><li>Windows Server</li><li>Active Directory</li><li>VLANs</li><li>Proxmox</li><li>Tanium</li></ul>
+          </div>
+          <div class="skill-row">
+            <h3>Exploitation</h3>
+            <ul class="inline"><li>GLPI</li><li>Service Now</li><li>Sauvegardes</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE : projets, présentés comme une file de tickets. Un <details> par projet, data-opt = sisr ou slam. -->
+    <section class="band b-taupe" id="projets">
+      <div class="in split">
+        <div class="side">
+          <h2>Projets</h2>
+        </div>
+
+        <div class="tickets">
+          <details class="ticket" data-opt="sisr" open>
+            <summary>
+              <span class="tid">#001</span>
+              <span class="ttitle">Node Proxmox</span>
+              <span class="topt">SISR</span>
+              <span class="tstatus">En cours</span> <!-- Ne pas oublier de changer la classe de "tstatus" a "tstatus done" quand le projet est fini. -->
+            </summary>
+            <div class="tbody">
+              <p><strong>Besoin.</strong> Projet personnel réalisé afin de renforcer mes connaissances en infrastructure.</p>
+              <p><strong>Réalisation.</strong> Configuration et sécurisation de mon node, qui pourrait héberger un site web.</p>
+              <p class="meta">Proxmox · TCP-IP · VM Linux</p>
+            </div>
+          </details>
+
+          <details class="ticket" data-opt="sisr">
+            <summary>
+              <span class="tid">#002</span>
+              <span class="ttitle">Gestion de parc et supervision</span>
+              <span class="topt">SISR</span>
+              <span class="tstatus">En cours</span> <!-- Ne pas oublier de changer la classe de "tstatus" a "tstatus done" quand le projet est fini. -->
+            </summary>
+            <div class="tbody">
+              <p><strong>Demande.</strong> Entreprise fictive de 18 employés. Savoir quelles machines existent et être prévenu quand un service tombe.</p>
+              <p><strong>Réalisation.</strong> Inventaire automatique avec GLPI, alertes de disponibilité avec Zabbix et procédure de prise en charge d’un ticket.</p>
+              <p class="meta">GLPI · Zabbix · Debian</p>
+            </div>
+          </details>
+
+          <details class="ticket" data-opt="slam">
+            <summary>
+              <span class="tid">#003</span>
+              <span class="ttitle">Dashboard Web personnalisable</span>
+              <span class="topt">SLAM</span>
+              <span class="tstatus">En cours</span>
+            </summary>
+            <div class="tbody">
+              <p><strong>Demande.</strong> Un site Web pour unifier plusieurs services en un seul site afin de faciliter l'acquisition d'informations.</p>
+              <p><strong>Réalisation.</strong> Site Web fonctionnel, base de données reliées interfaçant en PHP avec le site, hébergement dudit site · Cahier des charges</p>
+              <p class="meta">PHP · MySQL · HTML/CSS · Github</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE : parcours -->
+    <section class="band b-sage" id="parcours">
+      <div class="in split">
+        <h2>Parcours</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">Sept. 2026 – Juil. 2028</span>
+            <div>
+              <h3>BTS SIO SISR en alternance</h3>
+              <p>Pluxee France, Paris 75009 · Technicien IT en alternance <br> École IRIS Paris 75017 <br> Installation de poste · Dépannage de premier niveau · 
+                GLPI · Service Now · Tanium · Intune · Active Directory · Okta 
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Juil. 2025</span>
+            <div>
+              <h3>Baccalauréat Systèmes Numériques RISC mention Très Bien</h3>
+              <p>Lycée La Fayette · Champagne-sur-Seine 77430 <br> Notions en administration Windows Server et Linux · Bases en TCP/IP </p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Fev. - Mai — Nov. - Dec. 2024</span>
+            <div>
+              <h3>Stage de technicien systèmes et réseaux</h3>
+              <p>Communauté de Communes Moret-Seine-et-Loing<br> Installation de postes, création de comptes, dépannage de premier niveau et mise à jour de l’inventaire.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MODULE : veille technologique -->
+    <section class="band b-mauve" id="veille">
+      <div class="in split">
+        <h2>Veille</h2>
+        <div class="stack">
+          <p class="big">L'effet de l'IA dans l'accès à l'emploi</p>
+          <p>Abonnement à des flux RSS et études de statistiques d'organismes gouvernementaux.</p>
+          <p class="sources">Sources : En cours</p>
+        </div>
+        <div class="stack2">
+          <p class="big">Les moyens contemporains de la guerre d'information.</p>
+          <p>Je suis les alertes et les bonnes pratiques de maintien de l'esprit critique.
+            Vérification des informations et études du phénomène.
+          </p>
+          <p class="sources">Sources : Etudes en cours, à venir lorsque mes fiches de veilles seront complétées.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE : tableau de synthèse -->
+    <section class="band b-paper" id="synthese">
+      <div class="in split">
+        <h2>Synthèse</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">Situation</th><th scope="col">Bloc de compétences</th><th scope="col">Preuve</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Gestion d'inventaire GLPI</td><td>Support et mise à disposition de services informatiques</td><td>Procédure PDF</td></tr>
+              <tr><td>Domaine Active Directory</td><td>Administration des systèmes et des réseaux</td><td>Documentation et captures</td></tr>
+              <tr><td>Dashboard Web personnalisable</td><td>Conception et développement d’applications</td><td>Dépôt Git</td></tr>
+              <tr><td>Virtualisation de services</td><td>Administration systèmes et réseaux</td><td>Documentation et captures</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE : contact -->
+    <section class="band b-rose last" id="contact">
+      <div class="in">
+        <h2>Contact</h2>
+        <p class="mail"><a id="email" href="mailto:lorys.devine@mediaschool.me">lorys.devine@mediaschool.me</a></p>
+        <div class="contact-row">
+          <button class="btn" id="copy" type="button">Copier l’adresse</button>
+          <span>github.com/iris-ld</span>
+        </div>
+        <p class="foot">© 2026 Lorys Devine · BTS SIO SISR</p>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
